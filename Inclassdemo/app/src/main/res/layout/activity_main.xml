@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        tools:ignore="MissingConstraints">
+
+
+        <LinearLayout
+            android:layout_width="726dp"
+            android:layout_height="404dp"
+            android:orientation="horizontal">
+
+
+            <TextView
+                android:id="@+id/leftTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/textview"
+                android:textSize="60sp" />
+
+            <LinearLayout
+                android:layout_width="218dp"
+                android:layout_height="182dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="16dp"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/topButton"
+                    android:layout_width="164dp"
+                    android:layout_height="64dp"
+                    android:layout_weight="0.5"
+                    android:text="Button" />
+
+                <Button
+                    android:id="@+id/bottomButton"
+                    android:layout_width="158dp"
+                    android:layout_height="63dp"
+                    android:layout_weight="0.5"
+                    android:text="@string/button" />
+
+                <SeekBar
+                    android:id="@+id/seekBar"
+                    android:layout_width="201dp"
+                    android:layout_height="28dp"
+                    android:layout_weight="1" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/textWorld"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hello World!" />
+
+
+        </LinearLayout>
+
+        <edu.up.inclassdemo.MyView
+            android:id="@+id/surfaceView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            tools:layout_editor_absoluteX="1015dp
+"
+            tools:ignore="MissingClass" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
